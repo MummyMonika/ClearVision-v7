@@ -16,7 +16,7 @@
   /* ACCENT COLORS */
   --main-color: #ed76ff;
   --hover-color: #1e63b3;
-  --success-color: #689dba;
+  --success-color: #690dba;
   --danger-color: #982929;
   /* STATUS COLORS */
   --online-color: #43b581;
@@ -26,7 +26,7 @@
   --offline-color: #808080;
   /* APP BACKGROUND */
   --background-shading-percent: 70%;
-  --background-image: url(https://github.com/MummyMonika/image1/blob/main/MS1NOLIFULLRENDER.webp); 
+  --background-image: url(https://github.com/MummyMonika/image1/blob/main/MS1NOLIFULLRENDER.png); 
   --background-attachment: fixed;
   --background-filter: saturate(calc(var(--saturation-factor, 1) * 1));
   /* USER POPOUT BACKGROUND */
